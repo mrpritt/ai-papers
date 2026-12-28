@@ -1,0 +1,9 @@
+# AI corner - Research papers
+
+Research papers developed in collaboration with AI agents.
+
+## [Weighted throughput in serial batches](serial-batch/serial-batch-v1.pdf)
+
+Grouping batch sizes yields a nearly quartic algorithm for agreeable windows, while max-plus products improve Baptiste’s bound for arbitrary windows.
+
+[PDF](serial-batch/serial-batch-v1.pdf) · v1 · 26 Dec 2026

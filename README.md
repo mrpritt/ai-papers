@@ -6,4 +6,4 @@ Research papers developed in collaboration with AI agents.
 
 Grouping batch sizes yields a nearly quartic algorithm for agreeable windows, while max-plus products improve Baptiste’s bound for arbitrary windows.
 
-[PDF](serial-batch/serial-batch-v1.pdf) · v1 · 26 Dec 2026
+[PDF](serial-batch/serial-batch-v1.pdf) · [DOI](https://doi.org/10.5281/zenodo.25729701) · v1 · 26 Dec 2026

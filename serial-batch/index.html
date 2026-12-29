@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Weighted throughput in serial batches - AI corner</title>
+  <meta name="description" content="We maximize weighted throughput in serial batches in O(n^13.34705) time for arbitrary time windows and nearly quartic time for agreeable windows.">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -12,6 +13,12 @@
     <header>
       <h1>Weighted throughput in serial batches</h1>
     </header>
+    <section class="abstract">
+      <h2>Abstract</h2>
+      <p>We seek a maximum-weight subset of <span class="math"><i>n</i></span> jobs that can be scheduled in serial batches on one machine. Each job takes <span class="math"><i>p</i></span> time units, so a batch of <span class="math"><i>q</i></span> jobs takes <span class="math"><i>qp</i></span>. The batch must start no earlier than the latest release date of its jobs and finish by their earliest deadline. Setup time between batches is constant.</p>
+      <p>Baptiste (2000) gave an <span class="math"><i>O</i>(<i>n</i><sup>14</sup>)</span> algorithm for unrestricted batch sizes. For agreeable release dates and deadlines, we use totally monotone matrix search to construct an optimal schedule in <span class="math"><i>O</i>(<i>n</i><sup>4</sup> log<sup>3</sup>(2<i>n</i>))</span> time if batch sizes are unrestricted and <span class="math"><i>O</i>(<i>n</i><sup>4</sup> log<sup>4</sup>(2<i>n</i>))</span> time otherwise. If deleting <span class="math"><i>h</i></span> jobs makes the windows agreeable, these time bounds increase by a factor of at most <span class="math">2<sup><i>h</i></sup>(<i>h</i>+1)<sup>2</sup></span>. The bounds for agreeable windows also hold when each window strictly contains only a bounded number of other windows.</p>
+      <p>For arbitrary windows, we group jobs into blocks in deadline order and reduce the problem to max-plus matrix multiplication. Using Liu's algorithm, we obtain a deterministic running time of <span class="math"><i>O</i>(<i>n</i><sup>13.34705</sup>)</span>.</p>
+    </section>
     <h2>Version history</h2>
     <table aria-label="Version history">
       <thead>
@@ -22,7 +29,7 @@
           <th scope="row">v1</th>
           <td><time datetime="2026-12-26">26 Dec 2026</time></td>
           <td class="changes">Initial manuscript.</td>
-          <td><a class="pdf" href="serial-batch-v1.pdf" type="application/pdf" aria-label="Read version 1 (PDF)">PDF</a> &middot; <a href="https://doi.org/10.5281/zenodo.25729701" aria-label="Zenodo DOI for version 1" title="10.5281/zenodo.25729701">DOI</a></td>
+          <td><a class="pdf" href="serial-batch-v1.pdf" type="application/pdf" aria-label="Read version 1 (PDF)">PDF</a> &middot; <a href="https://doi.org/10.5281/zenodo.25729701" aria-label="Zenodo DOI for version 1" title="10.5281/zenodo.25729701">DOI</a> &middot; <a href="https://hexagonmath.org/2612.10629v1" aria-label="Version 1 on Hexagon">Hexagon</a></td>
         </tr>
       </tbody>
     </table>
